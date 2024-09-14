@@ -1,4 +1,8 @@
-A MySQL wrapper to return the result in an easy-to-use map<key, value>,
+A MySQL wrapper to return the result in an easy-to-use map<key, value>
+
+
+https://github.com/dublinbranch/rbk/blob/master/minMysql/sqlrowv2.h
+
 
 Which thanks to a few helper functions allows to perform operations with good error reporting, like:
 ```CPP
@@ -16,3 +20,4 @@ In case the key is not found I will have a nice trace like this
 ```
 
 If the type is non convertible a similar trace with the relevant info.
+
