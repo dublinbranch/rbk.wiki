@@ -1,6 +1,6 @@
 https://github.com/dublinbranch/rbk/blob/master/minMysql/sqlcomposer.h
 
-This is one needs a bit of rework, and to take inspiration from Boost::mysql I think but in short is just an helper to write nice sql like this
+This is one needs a bit of rework, and to take inspiration from Boost::mysql ... but in short is just an helper to write nice sql like this
 
 ```
 INSERT  INTO test SET 
